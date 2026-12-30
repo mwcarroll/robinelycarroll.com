@@ -199,7 +199,7 @@ p {
   font: 20px/1.65 Georgia, serif;
 }
 
-/* Wrapping a centered flex row keeps the final pair together. */
+/* Artwork gallery */
 .grid {
   display: flex;
   flex-wrap: wrap;
@@ -350,10 +350,5 @@ button {
 
   .grid a {
     width: calc(50% - 8px);
-  }
-
-  /* Give the first of 17 works its own row so the remaining works form pairs. */
-  .grid a:first-child {
-    margin-inline: 20%;
   }
 }
