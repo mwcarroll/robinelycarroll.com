@@ -95,6 +95,7 @@ section {
 
 h1,
 h2,
+h3,
 blockquote {
   margin: 0;
   font-family: Georgia, serif;
@@ -193,6 +194,13 @@ h2 {
   margin-bottom: 30px;
 }
 
+h3 {
+  text-align: center;
+  font-size: clamp(22px, 2.5vw, 28px);
+  letter-spacing: -.035em;
+  margin-bottom: 30px;
+}
+
 p {
   max-width: 700px;
   margin: 1em auto 0;
@@ -206,7 +214,7 @@ p {
   justify-content: center;
   gap: 24px;
   max-width: 1020px;
-  margin: 44px auto 0;
+  margin: 44px auto 30px;
 }
 
 /* Three columns share the space left after two 24px gaps. */
