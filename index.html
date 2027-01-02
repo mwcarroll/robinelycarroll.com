@@ -50,19 +50,26 @@
 
       <section class="hero" aria-label="Featured book">
         <a href="cover.png" aria-label="View full-size book cover">
-          <img class="cover" src="cover.png" width="1000" height="1500" alt="Loopwhole by Robin Ely Carroll, featuring a luminous shell on black">
+          <img class="cover" src="cover-900.webp"
+               srcset="cover-450.webp 450w, cover-900.webp 900w"
+               sizes="(max-width: 720px) min(55vw, 245px), min(40vw, 390px)"
+               width="3719" height="5542" alt="Loopwhole by Robin Ely Carroll, featuring a luminous shell on black">
         </a>
         <div>
           <h1>LOOPWHOLE <span>a memoir</span></h1>
           <blockquote><q>At its heart, Mom, it really is a love story.</q></blockquote>
           <div class="formats">
-            <div class="release">E-book and paperback launch <time datetime="2027-02-02">February 2, 2027</time></div>
+            <div class="release">To be released <time datetime="2027-02-02">February 2, 2027</time></div>
             <a class="order" href="https://www.amazon.com/dp/B0HSSJZWWS">
-              <span>Preorder e-book</span>
+              <span>Pre-order Kindle eBook</span>
               <img src="amazon.svg" width="90" height="48" alt="Available at Amazon">
             </a>
             <button class="order" type="button" disabled>
               <span>Paperback <small>Coming soon</small></span>
+              <img src="amazon.svg" width="90" height="48" alt="">
+            </button>
+            <button class="order" type="button" disabled>
+              <span>Hardcover <small>Coming soon</small></span>
               <img src="amazon.svg" width="90" height="48" alt="">
             </button>
           </div>
